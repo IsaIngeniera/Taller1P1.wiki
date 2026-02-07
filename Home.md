@@ -1,8 +1,9 @@
 # Welcome to the Taller1P1 Wiki!
 
 This repository contains my first challenge for the **Project Integrator 1** course.
- **Developed by:** Isabella Ocampo Sánchez  
- **Academic Program:** Systems Engineering, EAFIT University
+ 
+**Developed by:** Isabella Ocampo Sánchez  
+**Academic Program:** Systems Engineering, EAFIT University
 
 
 ## 1. **Home Page**:
