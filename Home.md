@@ -1,5 +1,6 @@
 # Welcome to the Taller1P1 Wiki!
 
+**In the readme you can find the basic information about this project**
 
 
 ## 1. **Home Page**:
